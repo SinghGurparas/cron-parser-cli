@@ -1,0 +1,13 @@
+{
+  "name": "cron_parser",
+  "version": "1.0.0",
+  "description": "parses and displays segments of cron expression.",
+  "license": "ISC",
+  "author": "Gurparas Singh",
+  "type": "module",
+  "main": "/src/cron-parser",
+  "scripts": {
+    "start": "node src/cron-parser.js \"*/15 0 1,15 * 1-5 /usr/bin/find\"",
+    "test": "node --test"
+  }
+}
